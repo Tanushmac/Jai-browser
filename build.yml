@@ -1,5 +1,4 @@
 name: Build Jai Browser (Windows, Linux, Android)
-
 on:
   push:
     branches: [ main ]
